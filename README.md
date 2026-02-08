@@ -6,13 +6,6 @@
 
 ---
 
-## 📄 Description
-
-> This project is only used to save the result of the curl query.
-
-
----
-
 ## ✨ Features
 
 * **Sequential curl execution:** Processes requests in the exact order defined in the curl file.
